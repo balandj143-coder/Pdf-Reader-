@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RJ Smart Teaching Studio</string>
+    <string name="studio_watermark_default">RJ Coaching Classes</string>
+    <string name="recording_channel_name">Screen &amp; Audio Recording</string>
+    <string name="recording_notification_title">RJ Studio Recording Active</string>
+    <string name="audio_notification_title">RJ Studio Voice Recording</string>
+</resources>

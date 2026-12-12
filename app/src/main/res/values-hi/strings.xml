@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">RJ स्मार्ट टीचिंग स्टूडियो</string>
+    <string name="studio_watermark_default">RJ कोचिंग क्लासेस</string>
+    <string name="recording_channel_name">स्क्रीन और ऑडियो रिकॉर्डिंग</string>
+    <string name="recording_notification_title">RJ स्टूडियो रिकॉर्डिंग चालू है</string>
+    <string name="audio_notification_title">RJ स्टूडियो वॉइस रिकॉर्डिंग</string>
+</resources>

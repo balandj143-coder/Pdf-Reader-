@@ -1,0 +1,6 @@
+{
+  "name": "RJ Smart Teaching Studio",
+  "description": "All-in-One Digital Teaching Studio with PDF Reader, Digital Pen Whiteboard, Screen & Audio Recorder, Live Camera PiP, Video Editor, and YouTube Live Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
